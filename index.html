@@ -4,136 +4,184 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Braised Beef and Spinach Cappellacci</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
 <main>
 
-<h1>Braised Beef and Spinach Cappellacci</h1>
-<p class="lede">Little hat shaped filled pasta with a braised short rib, spinach and cheese filling. The braising liquid becomes the sauce. Makes about 100 cappellacci, enough for 4 to 6 people with extras to freeze.</p>
+<header class="hero">
+  <p class="kicker">Una ricetta di famiglia</p>
+  <h1>Cappellacci</h1>
+  <p class="subtitle">di manzo brasato e spinaci</p>
+  <p class="english">Braised beef and spinach cappellacci</p>
+  <p class="lede">Little hat shaped pasta filled with short rib, spinach and Parmigiano, dressed in the reduced juices of its own braise. Makes about 100, enough for 4 to 6 people with plenty to freeze.</p>
+  <dl class="meta">
+    <div><dt>Brasato</dt><dd>1 hr pressure cooker, or 3 hrs oven</dd></div>
+    <div><dt>Riposo</dt><dd>overnight</dd></div>
+    <div><dt>Forma</dt><dd>about 1 hr</dd></div>
+  </dl>
+</header>
 
-<div class="meta">
-  <span><b>Braise</b> 1 hr pressure cooker, or 3 hrs oven</span>
-  <span><b>Rest</b> overnight</span>
-  <span><b>Shape</b> about 1 hr</span>
-</div>
+<section class="story">
+  <p class="label">La storia</p>
+  <h2>Little hats from Ferrara</h2>
+  <p><span class="initial">C</span>appellacci come from Ferrara, the old walled city in Emilia Romagna. The name means something like <em>battered old hats</em>: once folded and pinched, each one looks like the straw hats farmers wore in the fields of the Po valley.</p>
+  <p>Ferrara has been filling pasta for a very long time. In 1549 Cristoforo da Messisbugo, steward to the Este court, wrote down pumpkin filled tortelli for the duke's banquets, and <em>cappellacci di zucca</em> are still the city's signature dish.</p>
+  <p>Our filling borrows from a neighbouring tradition. Across Emilia and Piedmont, a slow Sunday braise, a <em>stracotto</em> or <em>brasato</em>, was never wasted. What was left became the filling for anolini and agnolotti del plin, and the braising liquid became the sauce. That is the whole idea here: short rib cooked slowly in red wine, chopped with spinach and Parmigiano, folded into Ferrara's little hats.</p>
+  <p>In Italian homes filled pasta is a family affair, made around one table with everyone folding. It asks for a day of patience and gives back a freezer full of dinners. Make it together.</p>
+</section>
 
-<h2>Ingredients</h2>
-<div class="cols">
 <section>
-<h3>Dough</h3>
-<ul class="check">
-  <li><label><input type="checkbox"> 500g 00 flour (all purpose works, slightly chewier)</label></li>
-  <li><label><input type="checkbox"> 5 large eggs, plus 2 extra yolks</label></li>
-  <li><label><input type="checkbox"> Semolina, for dusting the trays</label></li>
-</ul>
-<h3>Filling</h3>
-<ul class="check">
-  <li><label><input type="checkbox"> About 300g fresh spinach, or a 300g block of frozen</label></li>
-  <li><label><input type="checkbox"> 80g Parmigiano Reggiano, finely grated (about 3/4 cup), from a 200g block; the rest is for serving</label></li>
-  <li><label><input type="checkbox"> About 100g ricotta</label></li>
-  <li><label><input type="checkbox"> 1 egg yolk</label></li>
-  <li><label><input type="checkbox"> Grating of nutmeg</label></li>
-</ul>
-<h3>Sauce</h3>
-<ul class="check">
-  <li><label><input type="checkbox"> About 1/2 block unsalted butter</label></li>
-  <li><label><input type="checkbox"> 1 bunch fresh sage, for the brown butter option</label></li>
-</ul>
+  <p class="label">Gli ingredienti</p>
+  <h2>Ingredients</h2>
+  <div class="cols">
+  <div>
+  <h3>La sfoglia <small>dough</small></h3>
+  <ul class="check">
+    <li><label><input type="checkbox"><span>500g 00 flour (all purpose works, slightly chewier)</span></label></li>
+    <li><label><input type="checkbox"><span>5 large eggs, plus 2 extra yolks</span></label></li>
+    <li><label><input type="checkbox"><span>Semolina, for dusting the trays</span></label></li>
+  </ul>
+  <h3>Il ripieno <small>filling</small></h3>
+  <ul class="check">
+    <li><label><input type="checkbox"><span>About 300g fresh spinach, or a 300g block of frozen</span></label></li>
+    <li><label><input type="checkbox"><span>80g Parmigiano Reggiano, finely grated (about 3/4 cup), from a 200g block; the rest is for serving</span></label></li>
+    <li><label><input type="checkbox"><span>About 100g ricotta</span></label></li>
+    <li><label><input type="checkbox"><span>1 egg yolk</span></label></li>
+    <li><label><input type="checkbox"><span>Grating of nutmeg</span></label></li>
+  </ul>
+  <h3>Il condimento <small>sauce</small></h3>
+  <ul class="check">
+    <li><label><input type="checkbox"><span>About 1/2 block unsalted butter</span></label></li>
+    <li><label><input type="checkbox"><span>1 bunch fresh sage, for the brown butter option</span></label></li>
+  </ul>
+  </div>
+  <div>
+  <h3>Il brasato <small>braise</small></h3>
+  <ul class="check">
+    <li><label><input type="checkbox"><span>1.7 to 2kg bone in short rib (or 1.1 to 1.2kg boneless)</span></label></li>
+    <li><label><input type="checkbox"><span>1 yellow onion (white is fine), finely diced</span></label></li>
+    <li><label><input type="checkbox"><span>1 carrot, finely diced</span></label></li>
+    <li><label><input type="checkbox"><span>2 celery stalks, finely diced</span></label></li>
+    <li><label><input type="checkbox"><span>3 cloves garlic</span></label></li>
+    <li><label><input type="checkbox"><span>1 tbsp tomato paste</span></label></li>
+    <li><label><input type="checkbox"><span>1 cup (250ml) dry red wine, such as Cabernet, Merlot or Chianti</span></label></li>
+    <li><label><input type="checkbox"><span>900ml low sodium beef stock</span></label></li>
+    <li><label><input type="checkbox"><span>1 sprig rosemary, a few sprigs thyme, 1 bay leaf</span></label></li>
+    <li><label><input type="checkbox"><span>Salt and pepper</span></label></li>
+  </ul>
+  </div>
+  </div>
 </section>
+
 <section>
-<h3>Braise</h3>
-<ul class="check">
-  <li><label><input type="checkbox"> 1.7 to 2kg bone in short rib (or 1.1 to 1.2kg boneless)</label></li>
-  <li><label><input type="checkbox"> 1 yellow onion (white is fine), finely diced</label></li>
-  <li><label><input type="checkbox"> 1 carrot, finely diced</label></li>
-  <li><label><input type="checkbox"> 2 celery stalks, finely diced</label></li>
-  <li><label><input type="checkbox"> 3 cloves garlic</label></li>
-  <li><label><input type="checkbox"> 1 tbsp tomato paste</label></li>
-  <li><label><input type="checkbox"> 1 cup (250ml) dry red wine, such as Cabernet, Merlot or Chianti</label></li>
-  <li><label><input type="checkbox"> 900ml low sodium beef stock</label></li>
-  <li><label><input type="checkbox"> 1 sprig rosemary, a few sprigs thyme, 1 bay leaf</label></li>
-  <li><label><input type="checkbox"> Salt and pepper</label></li>
-</ul>
+  <p class="label">Uno &middot; Il brasato</p>
+  <h2>Braise the beef</h2>
+  <p class="note">Pick one method.</p>
+  <div class="cols">
+  <div class="method">
+  <h3>Pressure cooker <small>about 1 hour</small></h3>
+  <ol>
+    <li>Trim the thick outer fat off the short rib, leaving the fat running through the meat.</li>
+    <li>Season the beef and sear it in batches on the sauté setting.</li>
+    <li>Soften the onion, carrot, celery and garlic.</li>
+    <li>Stir in the tomato paste and cook 1 to 2 min until it darkens.</li>
+    <li>Pour in the red wine and scrape the bottom completely clean, or the cooker may show a burn warning.</li>
+    <li>Add the beef back with about 1/2 cup (125ml) of stock, plus the herbs. With the wine that makes about 1.5 cups of liquid. Nothing evaporates under pressure, so it needs far less than the oven.</li>
+    <li>Cook on high pressure: 55 to 60 min for bone in short rib, 45 to 50 min for boneless.</li>
+    <li>Let the pressure drop on its own for at least 15 min. A quick release makes the meat tougher and drier.</li>
+    <li>Check that it falls apart with a fork. If not, give it another 10 min at pressure.</li>
+  </ol>
+  </div>
+  <div class="method">
+  <h3>Oven <small>about 3 hours</small></h3>
+  <ol>
+    <li>Trim the thick outer fat off the short rib, leaving the fat running through the meat.</li>
+    <li>Season the beef and sear it well on all sides in a heavy pot, in batches.</li>
+    <li>Soften the onion, carrot, celery and garlic in the same pot.</li>
+    <li>Stir in the tomato paste and cook 1 to 2 min until it darkens.</li>
+    <li>Pour in the red wine and scrape up the browned bits.</li>
+    <li>Add the beef back with enough stock to come halfway up the meat, plus the herbs.</li>
+    <li>Cover and cook at 150°C (300°F) for about 3 hours, until it falls apart.</li>
+  </ol>
+  </div>
+  </div>
 </section>
-</div>
 
-<h2>1. Braise the beef</h2>
-<p>Pick one method.</p>
-<div class="cols">
-<section class="card">
-<h3>Pressure cooker <small>about 1 hour</small></h3>
-<ol>
-  <li>Trim the thick outer fat off the short rib, leaving the fat running through the meat.</li>
-  <li>Season the beef and sear it in batches on the sauté setting.</li>
-  <li>Soften the onion, carrot, celery and garlic.</li>
-  <li>Stir in the tomato paste and cook 1 to 2 min until it darkens.</li>
-  <li>Pour in the red wine and scrape the bottom completely clean, or the cooker may show a burn warning.</li>
-  <li>Add the beef back with about 1/2 cup (125ml) of stock, plus the herbs. With the wine that makes about 1.5 cups of liquid. Nothing evaporates under pressure, so it needs far less than the oven.</li>
-  <li>Cook on high pressure: 55 to 60 min for bone in short rib, 45 to 50 min for boneless.</li>
-  <li>Let the pressure drop on its own for at least 15 min. A quick release makes the meat tougher and drier.</li>
-  <li>Check that it falls apart with a fork. If not, give it another 10 min at pressure.</li>
-</ol>
+<section>
+  <p class="label">Due &middot; Il ripieno</p>
+  <h2>Make the filling</h2>
+  <ol>
+    <li>Cool the beef in its liquid and chill overnight. It tastes better and is much easier to fill with cold.</li>
+    <li>Lift off the fat that has set on top. Short rib releases a lot, so don't skip this.</li>
+    <li>Take out the beef, discard the bones and bay leaf, and strain the liquid, keeping it for the sauce.</li>
+    <li>Chop the beef fine by hand or with a few pulses in a food processor, to a coarse paste rather than shreds. Pull out any soft, jelly like bits of fat as you go.</li>
+    <li>Drain the ricotta in a sieve for about 30 min.</li>
+    <li>Wilt the fresh spinach (or thaw the frozen), squeeze it bone dry in a towel, and chop it.</li>
+    <li>Mix the beef, spinach, Parmigiano, ricotta, egg yolk and nutmeg. Season a little stronger than tastes right, since the pasta mutes it.</li>
+  </ol>
 </section>
-<section class="card">
-<h3>Oven <small>about 3 hours</small></h3>
-<ol>
-  <li>Trim the thick outer fat off the short rib, leaving the fat running through the meat.</li>
-  <li>Season the beef and sear it well on all sides in a heavy pot, in batches.</li>
-  <li>Soften the onion, carrot, celery and garlic in the same pot.</li>
-  <li>Stir in the tomato paste and cook 1 to 2 min until it darkens.</li>
-  <li>Pour in the red wine and scrape up the browned bits.</li>
-  <li>Add the beef back with enough stock to come halfway up the meat, plus the herbs.</li>
-  <li>Cover and cook at 150°C (300°F) for about 3 hours, until it falls apart.</li>
-</ol>
+
+<section>
+  <p class="label">Tre &middot; La pasta</p>
+  <h2>Shape and cook</h2>
+  <ol>
+    <li>Make the dough, knead until smooth, wrap and rest for 30 min.</li>
+    <li>Roll the dough thin, around setting 6 to 7 of 8 on the KitchenAid roller.</li>
+    <li>Cut into 7 to 8cm squares.</li>
+    <li>Put about 1 tsp of filling in the centre of each square.</li>
+    <li>Fold into a triangle, pressing out the air as you seal the edges.</li>
+    <li>Wrap the two bottom corners around your finger and pinch them together.</li>
+    <li>Set them on a semolina dusted tray, not touching.</li>
+    <li>Cook a test batch of 2 or 3 to check the seasoning and the dough thickness before shaping the rest.</li>
+    <li>Boil in well salted water for about 3 to 4 min (4 to 5 min from frozen).</li>
+  </ol>
 </section>
-</div>
 
-<h2>2. Make the filling</h2>
-<ol>
-  <li>Cool the beef in its liquid and chill overnight. It tastes better and is much easier to fill with cold.</li>
-  <li>Lift off the fat that has set on top. Short rib releases a lot, so don't skip this.</li>
-  <li>Take out the beef, discard the bones and bay leaf, and strain the liquid, keeping it for the sauce.</li>
-  <li>Chop the beef fine by hand or with a few pulses in a food processor, to a coarse paste rather than shreds. Pull out any soft, jelly like bits of fat as you go.</li>
-  <li>Drain the ricotta in a sieve for about 30 min.</li>
-  <li>Wilt the fresh spinach (or thaw the frozen), squeeze it bone dry in a towel, and chop it.</li>
-  <li>Mix the beef, spinach, Parmigiano, ricotta, egg yolk and nutmeg. Season a little stronger than tastes right, since the pasta mutes it.</li>
-</ol>
+<section>
+  <p class="label">Il condimento</p>
+  <h2>Sauce</h2>
+  <ul>
+    <li>Reduce the strained braising liquid until glossy and toss the pasta in it with a knob of butter.</li>
+    <li>Simpler option: brown butter, sage and Parmigiano.</li>
+    <li>From the pressure cooker the liquid comes out thinner and milder, so it needs a longer reduction on the stove or the sauté setting.</li>
+    <li>Taste after reducing, since it concentrates the acidity too. A knob of butter softens a sharp sauce.</li>
+  </ul>
+</section>
 
-<h2>3. Shape and cook</h2>
-<ol>
-  <li>Make the dough, knead until smooth, wrap and rest for 30 min.</li>
-  <li>Roll the dough thin, around setting 6 to 7 of 8 on the KitchenAid roller.</li>
-  <li>Cut into 7 to 8cm squares.</li>
-  <li>Put about 1 tsp of filling in the centre of each square.</li>
-  <li>Fold into a triangle, pressing out the air as you seal the edges.</li>
-  <li>Wrap the two bottom corners around your finger and pinch them together.</li>
-  <li>Set them on a semolina dusted tray, not touching.</li>
-  <li>Cook a test batch of 2 or 3 to check the seasoning and the dough thickness before shaping the rest.</li>
-  <li>Boil in well salted water for about 3 to 4 min (4 to 5 min from frozen).</li>
-</ol>
+<section class="tips">
+  <p class="label">I consigli</p>
+  <h2>Tips</h2>
+  <dl>
+    <dt>No wine option</dt>
+    <dd>Replace the red wine with the same amount of extra beef stock plus 1 tbsp red wine vinegar (or balsamic for a rounder, slightly sweeter sauce), and use the stock to scrape up the browned bits. Keep the vinegar to 1 tbsp in the pressure cooker, since nothing evaporates and the sharpness stays. Add a few drops to the finished sauce if it tastes flat.</dd>
+    <dt>Why short rib</dt>
+    <dd>The richest flavour, and bone in pieces make a silkier sauce. It runs fatty, which is why the trim, overnight chill and picking out soft fat matter. For a lighter filling, use half short rib and half chuck with the same method.</dd>
+    <dt>Low sodium stock</dt>
+    <dd>The liquid is reduced into the sauce, and regular stock turns too salty.</dd>
+    <dt>Onion</dt>
+    <dd>A yellow onion goes sweet and melts into the braise. Red onion can turn the sauce a greyish purple.</dd>
+    <dt>Why they burst</dt>
+    <dd>Wet spinach and overfilling are the two main reasons.</dd>
+    <dt>Roll thinner than seems right</dt>
+    <dd>The edges double up when folded, and thick dough gets chewy.</dd>
+    <dt>Semolina for dusting</dt>
+    <dd>Flour gets absorbed and turns gummy.</dd>
+    <dt>To freeze</dt>
+    <dd>Lay the shaped pasta on a semolina dusted tray, freeze solid, then bag it. Cook straight from frozen.</dd>
+    <dt>Sous vide option</dt>
+    <dd>Short rib at 68°C (155°F) for 48 to 72 hours gives very tender meat, but less braising liquid for the sauce.</dd>
+  </dl>
+</section>
 
-<h2>Sauce</h2>
-<ul>
-  <li>Reduce the strained braising liquid until glossy and toss the pasta in it with a knob of butter.</li>
-  <li>Simpler option: brown butter, sage and Parmigiano.</li>
-  <li>From the pressure cooker the liquid comes out thinner and milder, so it needs a longer reduction on the stove or the sauté setting.</li>
-  <li>Taste after reducing, since it concentrates the acidity too. A knob of butter softens a sharp sauce.</li>
-</ul>
+<footer>
+  <p class="fin">Buon appetito</p>
+</footer>
 
-<h2>Tips</h2>
-<ul>
-  <li><b>No wine option:</b> replace the red wine with the same amount of extra beef stock plus 1 tbsp red wine vinegar (or balsamic for a rounder, slightly sweeter sauce), and use the stock to scrape up the browned bits. Keep the vinegar to 1 tbsp in the pressure cooker, since nothing evaporates and the sharpness stays. Add a few drops to the finished sauce if it tastes flat.</li>
-  <li><b>Why short rib:</b> the richest flavour, and bone in pieces make a silkier sauce. It runs fatty, which is why the trim, overnight chill and picking out soft fat matter. For a lighter filling, use half short rib and half chuck with the same method.</li>
-  <li><b>Low sodium stock:</b> the liquid is reduced into the sauce, and regular stock turns too salty.</li>
-  <li><b>Onion:</b> a yellow onion goes sweet and melts into the braise. Red onion can turn the sauce a greyish purple.</li>
-  <li><b>Why they burst:</b> wet spinach and overfilling are the two main reasons.</li>
-  <li><b>Roll thinner than seems right:</b> the edges double up when folded, and thick dough gets chewy.</li>
-  <li><b>Semolina for dusting:</b> flour gets absorbed and turns gummy.</li>
-  <li><b>To freeze:</b> lay the shaped pasta on a semolina dusted tray, freeze solid, then bag it. Cook straight from frozen.</li>
-  <li><b>Sous vide option:</b> short rib at 68°C (155°F) for 48 to 72 hours gives very tender meat, but less braising liquid for the sauce.</li>
-  <li><b>Inspiration:</b> Piedmont's agnolotti del plin use a similar braised meat and greens filling.</li>
-</ul>
 </main>
 </body>
 </html>
