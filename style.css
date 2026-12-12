@@ -109,6 +109,25 @@ ul.check label:has(input:checked) span { color: var(--faint); text-decoration: l
 .tips dt { font: italic 500 1.2rem var(--display); color: var(--accent); margin-top: 22px; }
 .tips dd { margin: 2px 0 0; }
 
+/* Folding drawings */
+ol.folds { list-style: none; padding: 0; counter-reset: fold;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
+@media (min-width: 720px) { ol.folds { grid-template-columns: repeat(3, 1fr); } }
+ol.folds li { margin: 0; padding: 0; counter-increment: fold; }
+ol.folds figure { margin: 0; }
+ol.folds svg { display: block; width: 100%; max-width: 170px; margin: 0 auto 10px; overflow: visible; }
+ol.folds figcaption { font-size: 0.95rem; line-height: 1.5; }
+ol.folds figcaption::before { content: counter(fold) ". "; font: italic 1.05rem var(--display); color: var(--accent); }
+.folds .dough { fill: #f1e4c8; stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+.folds .fill { fill: #8c4a33; }
+.folds .bump { fill: #e6d3ad; stroke: var(--ink); stroke-width: 0.8; }
+.folds .cut { stroke: var(--accent); stroke-width: 1; stroke-dasharray: 4 4; fill: none; }
+.folds .seal { stroke: var(--accent); stroke-width: 1; stroke-dasharray: 2 3; fill: none; }
+.folds .finger { fill: none; stroke: var(--faint); stroke-width: 1; stroke-dasharray: 3 3; }
+.folds .arrow { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.folds .hole { fill: var(--paper); stroke: var(--ink); stroke-width: 0.8; }
+.fold-note { margin: 32px 0 0; }
+
 /* Photos, for later: <figure class="photo"><img src="..." alt="..."><figcaption>...</figcaption></figure> */
 .photo { margin: 48px -24px; }
 .photo img { width: 100%; display: block; }
