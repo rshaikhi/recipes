@@ -83,7 +83,26 @@ h3 small {
 /* Layout */
 .cols { display: grid; grid-template-columns: 1fr; gap: 8px 48px; }
 @media (min-width: 720px) { .cols { grid-template-columns: 1fr 1fr; } }
-.method { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 12px; }
+
+/* Tabs for "pick one" choices */
+.tabs { display: flex; gap: 32px; border-bottom: 1px solid var(--line); margin: 0 0 22px; }
+.tabs button {
+  appearance: none; background: none; border: 0; border-bottom: 1.5px solid transparent;
+  margin: 0 0 -1px; padding: 0 0 12px; cursor: pointer; text-align: left;
+  font: italic 500 1.35rem/1.1 var(--display); color: var(--faint);
+  transition: color 0.2s, border-color 0.2s;
+}
+.tabs button small {
+  display: block; margin-top: 4px; font: 0.66rem var(--serif);
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--faint);
+}
+.tabs button:hover { color: var(--muted); }
+.tabs button[aria-selected="true"] { color: var(--ink); border-color: var(--accent); }
+.tabs button[aria-selected="true"] small { color: var(--accent); }
+.tabs button:focus-visible { outline: 1px dotted var(--accent); outline-offset: 4px; }
+.panel { animation: fade 0.25s ease; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.aside { color: var(--muted); font-style: italic; margin: 16px 0 0; }
 
 /* Lists */
 ul, ol { padding-left: 1.2em; margin: 0; }
@@ -139,6 +158,9 @@ footer { margin-top: 96px; text-align: center; }
 .fin::before, .fin::after { content: ""; display: inline-block; width: 40px; height: 1px; background: var(--line); vertical-align: middle; margin: 0 16px; }
 
 @media print {
+  .tabs { display: none; }
+  .panel[hidden] { display: block; }
+  .panel::before { content: attr(data-title); display: block; font: italic 500 1.2rem var(--display); margin: 16px 0 4px; }
   .tricolore { display: none; }
   body { background: #fff; font-size: 12pt; }
   section { margin-top: 32px; }
