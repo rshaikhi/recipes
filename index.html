@@ -7,10 +7,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
+<nav class="toc" aria-label="Contents">
+  <button type="button" class="toc-bar" aria-expanded="false" aria-controls="toc-list"><span class="toc-current">Contents</span><span class="toc-label">Contents</span></button>
+  <ol id="toc-list">
+    <li><a href="#story"><span class="n"></span>Story</a></li>
+    <li><a href="#ingredients"><span class="n"></span>Ingredients</a></li>
+    <li><a href="#braise"><span class="n">1</span>Braise</a></li>
+    <li><a href="#filling"><span class="n">2</span>Filling</a></li>
+    <li><a href="#dough"><span class="n">3</span>Dough</a></li>
+    <li><a href="#fold"><span class="n">4</span>Fold</a></li>
+    <li><a href="#cook"><span class="n">5</span>Cook</a></li>
+    <li><a href="#sauce"><span class="n"></span>Sauce</a></li>
+    <li><a href="#tips"><span class="n"></span>Tips</a></li>
+  </ol>
+</nav>
 <main>
 
 <header class="hero">
@@ -26,7 +40,7 @@
   </dl>
 </header>
 
-<section class="story">
+<section id="story" class="story">
   <p class="label">La storia</p>
   <h2>Little hats from Ferrara</h2>
   <p><span class="initial">C</span>appellacci come from Ferrara, the old walled city in Emilia Romagna. The name means something like <em>battered old hats</em>: once folded and pinched, each one looks like the straw hats farmers wore in the fields of the Po valley.</p>
@@ -35,7 +49,7 @@
   <p>In Italian homes filled pasta is a family affair, made around one table with everyone folding. It asks for a day of patience and gives back a freezer full of dinners. Make it together.</p>
 </section>
 
-<section>
+<section id="ingredients">
   <p class="label">Gli ingredienti</p>
   <h2>Ingredients</h2>
   <div class="cols">
@@ -78,7 +92,7 @@
   </div>
 </section>
 
-<section>
+<section id="braise">
   <p class="label">Uno &middot; Il brasato</p>
   <h2>Braise the beef</h2>
   <div class="tabs" role="tablist" aria-label="Braising method" data-group="braise">
@@ -111,7 +125,7 @@
   </div>
 </section>
 
-<section>
+<section id="filling">
   <p class="label">Due &middot; Il ripieno</p>
   <h2>Make the filling</h2>
   <div class="tabs" role="tablist" aria-label="Cooling the braise" data-group="rest">
@@ -141,7 +155,7 @@
   </ol>
 </section>
 
-<section>
+<section id="dough">
   <p class="label">Tre &middot; La sfoglia</p>
   <h2>Make and roll the dough</h2>
   <ol>
@@ -156,7 +170,7 @@
   </ol>
 </section>
 
-<section>
+<section id="fold">
   <p class="label">Quattro &middot; I cappellacci</p>
   <h2>Fold the little hats</h2>
   <ol class="folds">
@@ -169,7 +183,7 @@
   <p class="note fold-note">If the edges won't stick, the dough has dried: dab the edge with a fingertip of water. Shaping the whole batch takes about an hour.</p>
 </section>
 
-<section>
+<section id="cook">
   <p class="label">Cinque &middot; In pentola</p>
   <h2>Cook</h2>
   <ol>
@@ -179,7 +193,7 @@
   </ol>
 </section>
 
-<section>
+<section id="sauce">
   <p class="label">Il condimento</p>
   <h2>Sauce</h2>
   <div class="tabs" role="tablist" aria-label="Sauce" data-group="sauce">
@@ -205,7 +219,7 @@
   </div>
 </section>
 
-<section class="tips">
+<section id="tips" class="tips">
   <p class="label">I consigli</p>
   <h2>Tips</h2>
   <dl>
@@ -259,6 +273,25 @@ document.querySelectorAll('.tabs').forEach(list => {
   const s = saved && document.getElementById(saved);
   if (s) show(s, false);
 });
+</script>
+<script>
+(() => {
+  const nav = document.querySelector('.toc'), bar = nav.querySelector('.toc-bar'), current = nav.querySelector('.toc-current');
+  const links = [...nav.querySelectorAll('a')];
+  const close = () => { nav.classList.remove('open'); bar.setAttribute('aria-expanded', 'false'); };
+  bar.addEventListener('click', () => { const o = nav.classList.toggle('open'); bar.setAttribute('aria-expanded', o); });
+  links.forEach(a => a.addEventListener('click', close));
+  new IntersectionObserver(([e]) => nav.classList.toggle('show', !e.isIntersecting))
+    .observe(document.querySelector('.hero h1'));
+  const setActive = id => links.forEach(a => {
+    const on = a.hash === '#' + id;
+    a.classList.toggle('active', on);
+    if (on) current.innerHTML = a.innerHTML;
+  });
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && setActive(e.target.id)),
+    { rootMargin: '-30% 0px -65% 0px' });
+  links.forEach(a => io.observe(document.querySelector(a.hash)));
+})();
 </script>
 </body>
 </html>
